@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Model files
+models/*.pkl
+
+# Generated prediction files
+data/processed/input.csv
+data/processed/output.csv
+
+# OS files
+.DS_Store
+Thumbs.db
